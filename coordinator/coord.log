@@ -1,0 +1,2874 @@
+[SYSTEM] 2PC Coordinator Online. Managing Cluster...
+
+========================================
+[COORD] Initiating Transaction TX-100
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-100 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-101
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-101 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-102
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-102 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-103
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-103 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-104
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-104 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-105
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-105 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-106
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-106 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-107
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-107 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-108
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-108 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-109
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-109 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-110
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-110 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-111
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-111 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-112
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-112 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-113
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-113 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-114
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-114 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-115
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-115 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-116
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-116 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-117
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-117 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-118
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-118 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-119
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-119 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-120
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-120 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-121
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-121 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-122
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-122 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-123
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-123 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-124
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-124 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-125
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-125 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-126
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-126 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-127
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-127 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-128
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-128 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-129
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-129 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-130
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-130 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-131
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-131 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-132
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-132 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-133
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-133 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-134
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-134 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-135
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-135 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-136
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-136 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-137
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-137 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-138
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-138 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-139
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-139 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-140
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-140 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-141
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-141 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-142
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-142 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-143
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-143 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-144
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-144 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-145
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-145 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-146
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-146 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-147
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-147 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-148
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-148 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-149
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-149 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-150
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-150 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-151
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-151 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-152
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-152 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-153
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-153 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-154
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-154 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-155
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-155 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-156
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-156 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-157
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-157 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-158
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-158 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-159
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-159 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-160
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-160 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-161
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-161 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-162
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-162 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-163
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-163 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-164
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-164 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-165
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-165 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-166
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-166 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-167
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-167 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-168
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-168 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-169
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-169 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-170
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-170 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-171
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-171 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-172
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-172 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-173
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-173 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-174
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-174 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-175
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-175 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-176
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-176 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-177
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-177 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-178
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-178 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-179
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-179 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-180
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-180 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-181
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-181 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-182
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-182 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-183
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-183 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-184
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-184 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-185
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-185 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-186
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-186 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-187
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-187 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-188
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-188 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-189
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-189 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-190
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-190 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-191
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-191 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-192
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-192 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-193
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-193 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-194
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-194 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-195
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-195 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-196
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-196 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-197
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-197 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-198
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-198 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-199
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-199 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-200
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-200 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-201
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-201 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-202
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-202 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-203
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: TIMEOUT
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Consensus Failed (Timeout/No). Global ABORT.
+[COORD] Phase 2: Broadcasting ABORT...
+[COORD] Transaction TX-203 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-204
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: TIMEOUT
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Consensus Failed (Timeout/No). Global ABORT.
+[COORD] Phase 2: Broadcasting ABORT...
+[COORD] Transaction TX-204 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-205
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: TIMEOUT
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Consensus Failed (Timeout/No). Global ABORT.
+[COORD] Phase 2: Broadcasting ABORT...
+[COORD] Transaction TX-205 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-206
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: TIMEOUT
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Consensus Failed (Timeout/No). Global ABORT.
+[COORD] Phase 2: Broadcasting ABORT...
+[COORD] Transaction TX-206 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-207
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: TIMEOUT
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Consensus Failed (Timeout/No). Global ABORT.
+[COORD] Phase 2: Broadcasting ABORT...
+[COORD] Transaction TX-207 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-208
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: TIMEOUT
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Consensus Failed (Timeout/No). Global ABORT.
+[COORD] Phase 2: Broadcasting ABORT...
+[COORD] Transaction TX-208 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-209
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: TIMEOUT
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Consensus Failed (Timeout/No). Global ABORT.
+[COORD] Phase 2: Broadcasting ABORT...
+[COORD] Transaction TX-209 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-210
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: TIMEOUT
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Consensus Failed (Timeout/No). Global ABORT.
+[COORD] Phase 2: Broadcasting ABORT...
+[COORD] Transaction TX-210 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-211
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: TIMEOUT
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Consensus Failed (Timeout/No). Global ABORT.
+[COORD] Phase 2: Broadcasting ABORT...
+[COORD] Transaction TX-211 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-212
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: TIMEOUT
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Consensus Failed (Timeout/No). Global ABORT.
+[COORD] Phase 2: Broadcasting ABORT...
+[COORD] Transaction TX-212 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-213
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: TIMEOUT
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Consensus Failed (Timeout/No). Global ABORT.
+[COORD] Phase 2: Broadcasting ABORT...
+[COORD] Transaction TX-213 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-214
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: TIMEOUT
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Consensus Failed (Timeout/No). Global ABORT.
+[COORD] Phase 2: Broadcasting ABORT...
+[COORD] Transaction TX-214 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-215
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: TIMEOUT
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Consensus Failed (Timeout/No). Global ABORT.
+[COORD] Phase 2: Broadcasting ABORT...
+[COORD] Transaction TX-215 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-216
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: TIMEOUT
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Consensus Failed (Timeout/No). Global ABORT.
+[COORD] Phase 2: Broadcasting ABORT...
+[COORD] Transaction TX-216 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-217
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: TIMEOUT
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Consensus Failed (Timeout/No). Global ABORT.
+[COORD] Phase 2: Broadcasting ABORT...
+[COORD] Transaction TX-217 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-218
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: TIMEOUT
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Consensus Failed (Timeout/No). Global ABORT.
+[COORD] Phase 2: Broadcasting ABORT...
+[COORD] Transaction TX-218 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-219
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: TIMEOUT
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Consensus Failed (Timeout/No). Global ABORT.
+[COORD] Phase 2: Broadcasting ABORT...
+[COORD] Transaction TX-219 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-220
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: TIMEOUT
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Consensus Failed (Timeout/No). Global ABORT.
+[COORD] Phase 2: Broadcasting ABORT...
+[COORD] Transaction TX-220 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-221
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: TIMEOUT
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Consensus Failed (Timeout/No). Global ABORT.
+[COORD] Phase 2: Broadcasting ABORT...
+[COORD] Transaction TX-221 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-222
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: TIMEOUT
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Consensus Failed (Timeout/No). Global ABORT.
+[COORD] Phase 2: Broadcasting ABORT...
+[COORD] Transaction TX-222 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-223
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: TIMEOUT
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Consensus Failed (Timeout/No). Global ABORT.
+[COORD] Phase 2: Broadcasting ABORT...
+[COORD] Transaction TX-223 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-224
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: TIMEOUT
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Consensus Failed (Timeout/No). Global ABORT.
+[COORD] Phase 2: Broadcasting ABORT...
+[COORD] Transaction TX-224 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-225
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: TIMEOUT
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Consensus Failed (Timeout/No). Global ABORT.
+[COORD] Phase 2: Broadcasting ABORT...
+[COORD] Transaction TX-225 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-226
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: TIMEOUT
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Consensus Failed (Timeout/No). Global ABORT.
+[COORD] Phase 2: Broadcasting ABORT...
+[COORD] Transaction TX-226 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-227
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: TIMEOUT
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Consensus Failed (Timeout/No). Global ABORT.
+[COORD] Phase 2: Broadcasting ABORT...
+[COORD] Transaction TX-227 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-228
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-228 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-229
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-229 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-230
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-230 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-231
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-231 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-232
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-232 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-233
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-233 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-234
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-234 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-235
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-235 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-236
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-236 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-237
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-237 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-238
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-238 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-239
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-239 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-240
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-240 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-241
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-241 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-242
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-242 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-243
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-243 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-244
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-244 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-245
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-245 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-246
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-246 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-247
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-247 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-248
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-248 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-249
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-249 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-250
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-250 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-251
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-251 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-252
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-252 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-253
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-253 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-254
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-254 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-255
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-255 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-256
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-256 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-257
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-257 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-258
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-258 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-259
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-259 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-260
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-260 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-261
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-261 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-262
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-262 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-263
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-263 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-264
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-264 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-265
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-265 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-266
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-266 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-267
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-267 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-268
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-268 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-269
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-269 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-270
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-270 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-271
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-271 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-272
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-272 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-273
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-273 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-274
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-274 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-275
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-275 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-276
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-276 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-277
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-277 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-278
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-278 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-279
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-279 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-280
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-280 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-281
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-281 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-282
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-282 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-283
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-283 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-284
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-284 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-285
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-285 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-286
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-286 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-287
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-287 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-288
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-288 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-289
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-289 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-290
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-290 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-291
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-291 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-292
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-292 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-293
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-293 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-294
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-294 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-295
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-295 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-296
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-296 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-297
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-297 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-298
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-298 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-299
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-299 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-300
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-300 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-301
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-301 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-302
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-302 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-303
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-303 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-304
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-304 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-305
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-305 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-306
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-306 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-307
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-307 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-308
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-308 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-309
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-309 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-310
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-310 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-311
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-311 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-312
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-312 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-313
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-313 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-314
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-314 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-315
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-315 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-316
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-316 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-317
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-317 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-318
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-318 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-319
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-319 Finalized.
+
+
+========================================
+[COORD] Initiating Transaction TX-320
+========================================
+[COORD] Phase 1: Broadcasting PREPARE...
+  -> Node on port 5001 replied: VOTE_YES
+  -> Node on port 5002 replied: VOTE_YES
+  -> Node on port 5003 replied: VOTE_YES
+
+[COORD] Global Consensus Reached: COMMIT
+[COORD] Phase 2: Broadcasting COMMIT...
+[COORD] Transaction TX-320 Finalized.
+
